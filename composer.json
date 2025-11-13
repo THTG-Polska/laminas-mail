@@ -12,7 +12,7 @@
         "php": "~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0",
         "ext-iconv": "*",
         "laminas/laminas-loader": "^2.9.0",
-        "laminas/laminas-mime": "^2.11.0",
+        "laminas/laminas-mime": "^2.13.0.x-dev",
         "laminas/laminas-stdlib": "^3.17.0",
         "laminas/laminas-validator": "^2.31.0",
         "symfony/polyfill-mbstring": "^1.27.0",
@@ -76,5 +76,11 @@
         "source": "https://github.com/laminas/laminas-mail",
         "docs": "https://docs.laminas.dev/laminas-mail/",
         "rss": "https://github.com/laminas/laminas-mail/releases.atom"
-    }
+    },
+    "repositories": [
+        {
+            "type": "git",
+            "url": "https://github.com/THTG-Polska/laminas-mime.git"
+        }
+    ]
 }
